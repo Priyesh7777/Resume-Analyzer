@@ -9,7 +9,7 @@ load_dotenv()
 api_key = os.getenv("GOOGLE_API_KEY")
 
 # Client initialize karna (Naya Tarika)
-client = genai.Client(api_key="AIzaSyBzAnb5yI1dsoIVxvc6bpfLN6wdprLFQMQ")
+client = genai.Client(api_key=api_key)
 
 
 def input_pdf_text(uploaded_file):
